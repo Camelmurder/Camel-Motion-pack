@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0" ExtensionBundleId="id.urbancognition.camelmotionpack" ExtensionBundleVersion="1.0.0" ExtensionBundleName="Camel Motion Pack" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+ <ExtensionList>
+  <Extension Id="id.urbancognition.camelmotionpack.panel" Version="1.0.0"/>
+ </ExtensionList>
+ <ExecutionEnvironment>
+  <HostList><Host Name="AEFT" Version="[24.0,26.99]"/></HostList>
+  <LocaleList><Locale Code="All"/></LocaleList>
+  <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="11.0"/></RequiredRuntimeList>
+ </ExecutionEnvironment>
+ <DispatchInfoList>
+  <Extension Id="id.urbancognition.camelmotionpack.panel">
+   <DispatchInfo>
+    <Resources><MainPath>./index.html</MainPath><ScriptPath>./host/main.jsx</ScriptPath></Resources>
+    <Lifecycle><AutoVisible>true</AutoVisible></Lifecycle>
+    <UI>
+     <Type>Panel</Type>
+     <Menu>Camel Motion Pack</Menu>
+     <Geometry>
+      <Size><Height>665</Height><Width>365</Width></Size>
+      <MinSize><Height>270</Height><Width>252</Width></MinSize>
+     </Geometry>
+    </UI>
+   </DispatchInfo>
+  </Extension>
+ </DispatchInfoList>
+</ExtensionManifest>
+
+
